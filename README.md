@@ -12,29 +12,38 @@ SysLock: a Windows utility (project just started)
 
 ## Features
 
-* Planned
+* **Hide Drives**: hide drive letters (A: to Z:) from File Explorer, for the current user or for all users
+* Dark / light theme that follows the Windows app mode
+* Planned: Lock / Unlock
 
 
 
 ## User's Guide
 
-See the [User's Guide](UsersGuide.md) for downloads and runtimes.
+See the [User's Guide](UsersGuide.md) for how to use SysLock, downloads and runtimes.
 
 
 
 ## Statistics
 
-![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
+![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+<br>
 ![Runtime](https://img.shields.io/badge/Runtime-.NET%204.8-lightblue)
 ![Runtime](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
 ![Runtime](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
-![VS](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
+<br>
+![IDE](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
 <br>
 ![status](https://img.shields.io/badge/status-in%20progress-orange) 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/SysLock-VB.NET/total)
+<br>
+![Downloads](https://img.shields.io/github/downloads/RemusRigo/SysLock-VB.NET/total)
 
 
 
 ## Roadmap
 
-* Project started
+* 2026-12-05: Add: info card
+* 2026-12-05: Mod: make rounded buttons
+* 2026-12-05: Add: Hide Drives page (current user / all users)
+* 2026-12-04: Add: Build UI/Skin/Theme
+* 2026-09-05: Project started
