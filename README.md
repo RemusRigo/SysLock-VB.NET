@@ -3,14 +3,14 @@ SysLock: a Windows utility (project just started)
 
 
 
-## Author
+## 👤 Author
 
 * [@remusrigo](https://github.com/RemusRigo)
 * [@remusrigo](https://sourceforge.net/u/remusrigo/profile)
 
 
 
-## Features
+## ✨ Features
 
 * **Hide Drives**: hide drive letters (A: to Z:) from File Explorer, for the current user or for all users
 * Dark / light theme that follows the Windows app mode
@@ -18,13 +18,13 @@ SysLock: a Windows utility (project just started)
 
 
 
-## User's Guide
+## ⚙️ User's Guide
 
 See the [User's Guide](UsersGuide.md) for how to use SysLock, downloads and runtimes.
 
 
 
-## Statistics
+## 🛠️ Statistics
 
 ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
 <br>
@@ -40,10 +40,10 @@ See the [User's Guide](UsersGuide.md) for how to use SysLock, downloads and runt
 
 
 
-## Roadmap
+## 🗺️ Roadmap
 
 * 2026-12-05: Add: info card
 * 2026-12-05: Mod: make rounded buttons
-* 2026-12-05: Add: Hide Drives page (current user / all users)
+* 2026-12-05: Add: frmHideDrives: Hide Drives page (current user / all users)
 * 2026-12-04: Add: Build UI/Skin/Theme
 * 2026-09-05: Project started
