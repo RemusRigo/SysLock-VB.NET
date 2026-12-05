@@ -145,12 +145,12 @@ Public Class frmHideDrives
 
       ' layout: tiles fill the page, the main button sits bottom-right
       Dim m As Integer = Skin.Dp(Me, 12)
-      Skin.StyleButton(btnShowHide, primary:=True)
-      Skin.RoundCorners(btnShowHide, radius:=8)
-      btnShowHide.Size = New Size(Skin.Dp(Me, 120), Skin.Dp(Me, 34))
-      btnShowHide.Location = New Point(ClientSize.Width - m - btnShowHide.Width, ClientSize.Height - m - btnShowHide.Height)
-      btnShowHide.Anchor = AnchorStyles.Bottom Or AnchorStyles.Right
-      pnlDrives.SetBounds(m, m, Math.Max(0, ClientSize.Width - 2 * m), Math.Max(0, btnShowHide.Top - 2 * m))
+      Skin.StyleButton(btnApply, primary:=True)
+      Skin.RoundCorners(btnApply, radius:=8)
+      btnApply.Size = New Size(Skin.Dp(Me, 120), Skin.Dp(Me, 34))
+      btnApply.Location = New Point(ClientSize.Width - m - btnApply.Width, ClientSize.Height - m - btnApply.Height)
+      btnApply.Anchor = AnchorStyles.Bottom Or AnchorStyles.Right
+      pnlDrives.SetBounds(m, m, Math.Max(0, ClientSize.Width - 2 * m), Math.Max(0, btnApply.Top - 2 * m))
       pnlDrives.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
       AddHandler pnlDrives.Resize, Sub() LayoutDriveBoxes()
    End Sub
@@ -213,8 +213,8 @@ Public Class frmHideDrives
    ' frmHideDrives: Load
    Private Sub frmHideDrives_Load(sender As Object, e As EventArgs) Handles MyBase.Load
       Dim elevated As Boolean = IsAppElevated()
-      lblInfo.Text = lblInfo.Text & vbCrLf & If(elevated, "Running as administrator (can make changes)", "Running as standard user (cannot make changes)")
-      btnShowHide.Enabled = elevated
+      lblInfo.Text = If(elevated, "Running as administrator (can make changes)", "Running as standard user (cannot make changes)") & vbCrLf & "Changes will take effect after a logoff/logon or restart."
+      btnApply.Enabled = elevated
 
       Skin.StyleCard(lblInfo, If(elevated, CardKind.Info, CardKind.Warning))
 
@@ -243,7 +243,7 @@ Public Class frmHideDrives
 
    '-----------------------------------------------------------------------------------------------
    ' btnShowHide: click: update the registry based on the checkboxes
-   Private Sub btnShowHide_Click(sender As Object, e As EventArgs) Handles btnShowHide.Click
+   Private Sub btnShowHide_Click(sender As Object, e As EventArgs) Handles btnApply.Click
       UpdateRegHiddenDrives()
    End Sub
 

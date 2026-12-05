@@ -1,5 +1,5 @@
 # SysLock
-SysLock: a Windows utility (project just started)
+SysLock: a Windows utility that locks/hides different components/items
 
 ![Screenshot](https://github.com/RemusRigo/SysLock-VB.NET/blob/main/Screenshots/Screenshot1.png)
 
@@ -14,9 +14,8 @@ SysLock: a Windows utility (project just started)
 
 ## ✨ Features
 
-* **Hide Drives**: hide drive letters (A: to Z:) from File Explorer, for the current user or for all users
+* Hide Drives: hide drive letters (A: to Z:) from File Explorer, for the current user or for all users
 * Dark / light theme that follows the Windows app mode
-* Planned: Lock / Unlock
 
 
 

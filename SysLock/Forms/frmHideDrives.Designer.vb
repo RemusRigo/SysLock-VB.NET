@@ -23,7 +23,7 @@ Partial Class frmHideDrives
    <System.Diagnostics.DebuggerStepThrough()> _
    Private Sub InitializeComponent()
       pnlDrives = New Panel()
-      btnShowHide = New Button()
+      btnApply = New Button()
       rbtnCurrentUser = New RadioButton()
       rbtnAllUsers = New RadioButton()
       lblInfo = New Label()
@@ -36,14 +36,14 @@ Partial Class frmHideDrives
       pnlDrives.Size = New Size(603, 376)
       pnlDrives.TabIndex = 0
       ' 
-      ' btnShowHide
+      ' btnApply
       ' 
-      btnShowHide.Location = New Point(537, 412)
-      btnShowHide.Name = "btnShowHide"
-      btnShowHide.Size = New Size(75, 23)
-      btnShowHide.TabIndex = 1
-      btnShowHide.Text = "Show/Hide"
-      btnShowHide.UseVisualStyleBackColor = True
+      btnApply.Location = New Point(537, 412)
+      btnApply.Name = "btnApply"
+      btnApply.Size = New Size(75, 23)
+      btnApply.TabIndex = 1
+      btnApply.Text = "Apply"
+      btnApply.UseVisualStyleBackColor = True
       ' 
       ' rbtnCurrentUser
       ' 
@@ -74,21 +74,21 @@ Partial Class frmHideDrives
       lblInfo.Anchor = AnchorStyles.Bottom Or AnchorStyles.Left
       lblInfo.AutoSize = True
       lblInfo.ForeColor = Color.Silver
-      lblInfo.Location = New Point(220, 394)
+      lblInfo.Location = New Point(180, 394)
       lblInfo.Name = "lblInfo"
-      lblInfo.Size = New Size(154, 15)
+      lblInfo.Size = New Size(28, 15)
       lblInfo.TabIndex = 4
-      lblInfo.Text = "Restart PC to apply changes"
+      lblInfo.Text = "Info"
       ' 
       ' frmHideDrives
       ' 
-      AutoScaleDimensions = New SizeF(7F, 15F)
+      AutoScaleDimensions = New SizeF(7.0F, 15.0F)
       AutoScaleMode = AutoScaleMode.Font
       ClientSize = New Size(624, 441)
       Controls.Add(lblInfo)
       Controls.Add(rbtnAllUsers)
       Controls.Add(rbtnCurrentUser)
-      Controls.Add(btnShowHide)
+      Controls.Add(btnApply)
       Controls.Add(pnlDrives)
       Name = "frmHideDrives"
       Text = "Hide Drives"
@@ -97,7 +97,7 @@ Partial Class frmHideDrives
    End Sub
 
    Friend WithEvents pnlDrives As Panel
-   Friend WithEvents btnShowHide As Button
+   Friend WithEvents btnApply As Button
    Friend WithEvents rbtnCurrentUser As RadioButton
    Friend WithEvents rbtnAllUsers As RadioButton
    Friend WithEvents lblInfo As Label

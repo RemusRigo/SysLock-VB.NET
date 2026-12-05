@@ -24,7 +24,7 @@ Public Class frmLock
       lblTitle.TextAlign = ContentAlignment.MiddleLeft
       SplitContainer.Panel1.Controls.Add(lblTitle)
 
-      Skin.StyleNavButton(btnLock, GlyphLock)
+      Skin.StyleNavButton(btnRestrictions, GlyphLock)
       Skin.StyleNavButton(btnHideDrives, GlyphDrive)
 
       SplitContainer.SplitterWidth = 1                               ' a thin line between sidebar and page
@@ -58,7 +58,7 @@ Public Class frmLock
 
       Dim y As Integer = lblTitle.Bottom + Skin.Dp(Me, 8)
       Dim h As Integer = Skin.Dp(Me, 38)
-      For Each b As Button In {btnLock, btnHideDrives}
+      For Each b As Button In {btnRestrictions, btnHideDrives}
          b.SetBounds(m, y, w, h)
          y += h + Skin.Dp(Me, 4)
       Next
@@ -80,13 +80,17 @@ Public Class frmLock
       page.Show()
       Skin.ApplyTo(page)
 
-      For Each b As Button In {btnLock, btnHideDrives}
+      For Each b As Button In {btnRestrictions, btnHideDrives}
          Skin.SetNavSelected(b, b Is navButton)
       Next
    End Sub
 
+   Private Sub btnLock_Click(sender As Object, e As EventArgs) Handles btnRestrictions.Click
+      ShowPage(New frmRestrictions, DirectCast(sender, Button))
+   End Sub
+
    Private Sub btnHideDrives_Click(sender As Object, e As EventArgs) Handles btnHideDrives.Click
-      ShowPage(New frmHideDrives(), btnHideDrives)
+      ShowPage(New frmHideDrives(), DirectCast(sender, Button))
    End Sub
 
 End Class

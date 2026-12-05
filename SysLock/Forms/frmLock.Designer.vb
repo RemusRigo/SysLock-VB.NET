@@ -23,7 +23,7 @@ Partial Class frmLock
    <System.Diagnostics.DebuggerStepThrough()> _
    Private Sub InitializeComponent()
       SplitContainer = New SplitContainer()
-      btnLock = New Button()
+      btnRestrictions = New Button()
       btnHideDrives = New Button()
       CType(SplitContainer, ComponentModel.ISupportInitialize).BeginInit()
       SplitContainer.Panel1.SuspendLayout()
@@ -39,20 +39,20 @@ Partial Class frmLock
       ' 
       ' SplitContainer.Panel1
       ' 
-      SplitContainer.Panel1.Controls.Add(btnLock)
+      SplitContainer.Panel1.Controls.Add(btnRestrictions)
       SplitContainer.Panel1.Controls.Add(btnHideDrives)
       SplitContainer.Size = New Size(884, 461)
       SplitContainer.SplitterDistance = 175
       SplitContainer.TabIndex = 0
       ' 
-      ' btnLock
+      ' btnRestrictions
       ' 
-      btnLock.Location = New Point(12, 14)
-      btnLock.Name = "btnLock"
-      btnLock.Size = New Size(143, 23)
-      btnLock.TabIndex = 1
-      btnLock.Text = "Lock/Unlock"
-      btnLock.UseVisualStyleBackColor = True
+      btnRestrictions.Location = New Point(12, 14)
+      btnRestrictions.Name = "btnRestrictions"
+      btnRestrictions.Size = New Size(143, 23)
+      btnRestrictions.TabIndex = 1
+      btnRestrictions.Text = "Restrictions"
+      btnRestrictions.UseVisualStyleBackColor = True
       ' 
       ' btnHideDrives
       ' 
@@ -80,5 +80,5 @@ Partial Class frmLock
 
    Friend WithEvents SplitContainer As SplitContainer
    Friend WithEvents btnHideDrives As Button
-   Friend WithEvents btnLock As Button
+   Friend WithEvents btnRestrictions As Button
 End Class
