@@ -1,6 +1,8 @@
 # SysLock
 SysLock: a Windows utility (project just started)
 
+![Screenshot](https://github.com/RemusRigo/SysLock-VB.NET/blob/main/Screenshots/Screenshot1.png)
+
 
 
 ## 👤 Author
